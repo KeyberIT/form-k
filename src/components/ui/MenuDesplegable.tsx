@@ -1,7 +1,7 @@
 import type { FieldError, UseFormRegister } from "react-hook-form";
 import type { FormSchemaType } from "../../schemas/formSchema";
 
-type SelectFieldProps = {
+type MenuDesplegableProps = {
   label: string;
   name: keyof FormSchemaType;
   options: { value: string; label: string }[];
@@ -10,14 +10,14 @@ type SelectFieldProps = {
   className?: string;
 };
 
-export const SelectField = ({
+export const MenuDesplegable = ({
   label,
   name,
   options,
   register,
   error,
   className = "",
-}: SelectFieldProps) => (
+}: MenuDesplegableProps) => (
   <div className={className}>
     <label
       htmlFor={name}

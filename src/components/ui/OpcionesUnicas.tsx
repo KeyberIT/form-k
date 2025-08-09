@@ -1,7 +1,7 @@
 import type { FieldError, UseFormRegister } from "react-hook-form";
 import type { FormSchemaType } from "../../schemas/formSchema";
 
-type RadioGroupFieldProps = {
+type OpcionesUnicasProps = {
   label: string;
   name: keyof FormSchemaType;
   options: { value: string; label: string }[];
@@ -10,14 +10,14 @@ type RadioGroupFieldProps = {
   className?: string;
 };
 
-export const RadioGroupField = ({
+export const OpcionesUnicas = ({
   label,
   name,
   options,
   register,
   error,
   className = "",
-}: RadioGroupFieldProps) => (
+}: OpcionesUnicasProps) => (
   <div className={className}>
     <span className="block text-sm font-medium text-slate-300 mb-2">
       {label}

@@ -1,7 +1,7 @@
 import type { UseFormRegister, FieldErrors, UseFormWatch } from "react-hook-form";
 import type { FormSchemaType } from "../../schemas/formSchema";
-import { SelectField } from "../ui/SelectField";
-import { RadioGroupField } from "../ui/RadioGroupField";
+import { MenuDesplegable } from "../ui/MenuDesplegable";
+import { OpcionesUnicas } from "../ui/OpcionesUnicas";
 
 type SeccionPreferenciasProps = {
   register: UseFormRegister<FormSchemaType>;
@@ -21,7 +21,7 @@ export const SeccionPreferencias = ({
       <h2 className="text-xl font-semibold text-white">Preferencias</h2>
       
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <SelectField
+        <MenuDesplegable
           label="País de residencia"
           name="pais"
           options={[
@@ -35,7 +35,7 @@ export const SeccionPreferencias = ({
         />
         
         <div>
-          <RadioGroupField
+          <OpcionesUnicas
             label="Género"
             name="genero"
             options={[
@@ -78,7 +78,7 @@ export const SeccionPreferencias = ({
       </div>
       
       <div className="pt-2">
-        <RadioGroupField
+        <OpcionesUnicas
           label="¿Tienes carnet de conducir?"
           name="disponeCarnet"
           options={[

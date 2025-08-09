@@ -1,7 +1,7 @@
 import type { FieldError, UseFormRegister } from "react-hook-form";
 import type { FormSchemaType } from "../../schemas/formSchema";
 
-type InputFieldProps = {
+type CampoTextoProps = {
   label: string;
   name: keyof FormSchemaType;
   type?: string;
@@ -11,7 +11,7 @@ type InputFieldProps = {
   className?: string;
 };
 
-export const InputField = ({
+export const CampoTexto = ({
   label,
   name,
   type = "text",
@@ -19,7 +19,7 @@ export const InputField = ({
   register,
   error,
   className = "",
-}: InputFieldProps) => (
+}: CampoTextoProps) => (
   <div className={className}>
     <label
       htmlFor={name}

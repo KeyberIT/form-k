@@ -1,6 +1,6 @@
 import type { UseFormRegister, FieldErrors } from "react-hook-form";
 import type { FormSchemaType } from "../../schemas/formSchema";
-import { InputField } from "../ui/InputField";
+import { CampoTexto } from "../ui/CampoTexto";
 
 type SeccionSeguridadProps = {
   register: UseFormRegister<FormSchemaType>;
@@ -12,7 +12,7 @@ export const SeccionSeguridad = ({ register, errors }: SeccionSeguridadProps) =>
     <h2 className="text-xl font-semibold text-white">Seguridad</h2>
     
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <InputField
+      <CampoTexto
         label="Contraseña"
         name="password"
         type="password"
@@ -21,7 +21,7 @@ export const SeccionSeguridad = ({ register, errors }: SeccionSeguridadProps) =>
         placeholder="Mínimo 8 caracteres"
       />
       
-      <InputField
+      <CampoTexto
         label="Confirmar contraseña"
         name="confirmarPassword"
         type="password"

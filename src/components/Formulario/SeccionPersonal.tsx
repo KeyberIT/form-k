@@ -1,6 +1,6 @@
 import type { UseFormRegister, FieldErrors } from "react-hook-form";
 import type { FormSchemaType } from "../../schemas/formSchema";
-import { InputField } from "../ui/InputField";
+import { CampoTexto } from "../ui/CampoTexto";
 import { CargarArchivo } from "../ui/CargarArchivo";
 
 type SeccionPersonalProps = {
@@ -13,7 +13,7 @@ export const SeccionPersonal = ({ register, errors }: SeccionPersonalProps) => (
     <h2 className="text-xl font-semibold text-white">Información Personal</h2>
     
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <InputField
+      <CampoTexto
         label="Nombre completo"
         name="nombreCompleto"
         register={register}
@@ -21,7 +21,7 @@ export const SeccionPersonal = ({ register, errors }: SeccionPersonalProps) => (
         placeholder="Ej: Juan Pérez"
       />
       
-      <InputField
+      <CampoTexto
         label="Correo electrónico"
         name="email"
         type="email"
@@ -30,7 +30,7 @@ export const SeccionPersonal = ({ register, errors }: SeccionPersonalProps) => (
         placeholder="ejemplo@correo.com"
       />
       
-      <InputField
+      <CampoTexto
         label="Fecha de nacimiento"
         name="fechaNacimiento"
         type="date"
@@ -38,7 +38,7 @@ export const SeccionPersonal = ({ register, errors }: SeccionPersonalProps) => (
         error={errors.fechaNacimiento}
       />
       
-      <InputField
+      <CampoTexto
         label="Color favorito"
         name="colorFavorito"
         type="color"
